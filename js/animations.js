@@ -1,0 +1,1 @@
+(function(){const observer="IntersectionObserver" in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("reveal");observer.unobserve(entry.target)}}),{threshold:.12}):null;if(observer)document.querySelectorAll(".content-section,.card,.manga-card").forEach(el=>observer.observe(el));})();

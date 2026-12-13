@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ReadRo - Discover Books and Manga</title>
+  <meta name="description" content="A public digital library for discovering legally available books and manga.">
+  <meta property="og:title" content="ReadRo"><meta property="og:type" content="website">
+  <link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/navigation.css">
+  <link rel="stylesheet" href="/css/books.css"><link rel="stylesheet" href="/css/manga.css">
+  <link rel="stylesheet" href="/css/responsive.css"><link rel="stylesheet" href="/css/animations.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">The digital reading room</p><h1>Stories worth<br>discovering.</h1><p>Explore books and manga through legally authorized sources.</p>
+      <form id="heroSearch" class="search-bar"><input name="q" aria-label="Search" placeholder="Search titles, authors, genres..."><button type="submit">Search</button></form></div>
+    </section>
+    <section class="content-section" data-section="trendingBooks"><div class="section-heading"><h2>Featured books</h2><a href="/pages/books.html">View all</a></div><div id="featuredBooks" class="card-grid"><div class="skeleton"></div></div></section>
+    <section class="content-section" data-section="trendingManga"><div class="section-heading"><h2>Featured manga</h2><a href="/pages/manga.html">View all</a></div><div id="featuredManga" class="manga-grid"><div class="skeleton"></div></div></section>
+    <section class="content-section"><div class="section-heading"><h2>Recently added</h2><a href="/pages/discover.html">Discover more</a></div><div id="recentContent" class="card-grid"><div class="skeleton"></div></div></section>
+  </main>
+  <div id="footer"></div>
+  <script src="/js/main.js"></script><script src="/js/navigation.js"></script><script src="/js/homepage.js"></script><script src="/js/animations.js"></script>
+</body>
+</html>

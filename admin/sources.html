@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sources - ReadRo Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h2>ReadRo</h2>
+      <nav>
+        <a href="/admin/dashboard.html">Dashboard</a>
+        <a href="/admin/books.html">Books</a>
+        <a href="/admin/manga.html">Manga</a>
+        <a href="/admin/sources.html">Sources</a>
+        <a href="/admin/synchronization.html">Synchronization</a>
+        <a href="/admin/settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <h1>Source Management</h1>
+      <p>Catalogue integrations import metadata and original-source links only. Chapter and book content is never copied by these providers.</p>
+      <div id="sourceList" class="source-grid" aria-live="polite"></div>
+      <p id="sourceStatus" role="status"></p>
+    </main>
+  </div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

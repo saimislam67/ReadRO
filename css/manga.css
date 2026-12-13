@@ -1,0 +1,1 @@
+.manga-card{border:1px solid var(--border);background:var(--card);padding:10px;transition:.25s}.manga-card img{width:100%;aspect-ratio:2/3;object-fit:cover}.manga-card h3{font-family:Georgia,serif;font-size:1.05rem;margin:12px 4px 4px}.manga-card p{color:var(--muted);font-size:.82rem;margin:4px}.manga-grid{grid-template-columns:repeat(6,minmax(0,1fr))}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Book Details - ReadRo Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h2>ReadRo</h2>
+      <nav>
+        <a href="/admin/dashboard.html">Dashboard</a>
+        <a href="/admin/books.html">Books</a>
+        <a href="/admin/add-book.html">Add book</a>
+      </nav>
+    </aside>
+    <main class="admin-main book-details-page">
+      <a class="book-back-link" href="/admin/books.html">Back to books</a>
+      <div class="book-detail-heading">
+        <h1>Book Details</h1>
+        <button id="editBookButton" class="primary-button" type="button" hidden>Edit book</button>
+      </div>
+      <p id="bookDetailState" class="book-detail-state" role="status">Loading book details...</p>
+      <section id="bookDetails" class="book-detail-card" hidden>
+        <div id="bookDetailCover" class="book-detail-cover"></div>
+        <div class="book-detail-content">
+          <h2 id="bookDetailTitle"></h2>
+          <p id="bookPublicationStatus" class="book-publication-status"></p>
+          <dl class="book-metadata">
+            <div><dt>Title</dt><dd id="bookTitleValue"></dd></div>
+            <div><dt>Author</dt><dd id="bookAuthorValue"></dd></div>
+            <div><dt>Description</dt><dd id="bookDescriptionValue" class="book-description"></dd></div>
+            <div><dt>ISBN</dt><dd id="bookIsbnValue"></dd></div>
+            <div><dt>Publisher</dt><dd id="bookPublisherValue"></dd></div>
+            <div><dt>Publication year</dt><dd id="bookYearValue"></dd></div>
+            <div><dt>Language</dt><dd id="bookLanguageValue"></dd></div>
+            <div><dt>Genre</dt><dd id="bookGenreValue"></dd></div>
+            <div><dt>Original source</dt><dd id="bookSourceValue"></dd></div>
+            <div><dt>Original source URL</dt><dd id="bookSourceUrlValue"></dd></div>
+            <div><dt>External reading / preview</dt><dd id="bookReadingUrlValue"></dd></div>
+            <div><dt>Publication status</dt><dd id="bookStatusValue"></dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="book-reading-sources" aria-labelledby="bookReadingSourcesHeading">
+        <div class="book-detail-heading">
+          <h2 id="bookReadingSourcesHeading">Reading sources</h2>
+          <button id="discoverBookReadingSources" class="primary-button" type="button">Search reading sources</button>
+        </div>
+        <p id="bookReadingSourcesStatus" class="book-detail-state" role="status"></p>
+        <div id="bookReadingSources"></div>
+      </section>
+      <form id="editBookForm" class="admin-form book-edit-form" hidden>
+        <label>Title<input name="title" maxlength="500" required></label>
+        <label>Author<input name="author" maxlength="500"></label>
+        <label>ISBN<input name="isbn" maxlength="100"></label>
+        <label>Publisher<input name="publisher" maxlength="500"></label>
+        <label>Publication year<input name="publication_year" type="number" min="0" max="9999"></label>
+        <label>Language<input name="language" maxlength="100"></label>
+        <label>Genre<input name="genre" maxlength="200"></label>
+        <label>Cover image URL<input name="cover_url" type="url" maxlength="2048"></label>
+        <label>Original source URL<input name="source_url" type="url" maxlength="2048"></label>
+        <label>External reading / preview URL<input name="external_reading_url" type="url" maxlength="2048" placeholder="Google Books, Project Gutenberg, Wikisource, or Standard Ebooks"></label>
+        <label class="book-edit-description">Description<textarea name="description" rows="8" maxlength="20000"></textarea></label>
+        <div class="book-edit-actions">
+          <button class="primary-button" type="submit">Save changes</button>
+          <button id="cancelBookEdit" class="book-secondary-button" type="button">Cancel</button>
+        </div>
+        <p id="bookEditStatus" class="book-detail-state" role="status"></p>
+      </form>
+    </main>
+  </div>
+  <script src="/js/main.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

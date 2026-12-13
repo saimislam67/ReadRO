@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://readro.example/</loc></url>
+  <url><loc>https://readro.example/pages/books.html</loc></url>
+  <url><loc>https://readro.example/pages/manga.html</loc></url>
+  <url><loc>https://readro.example/pages/discover.html</loc></url>
+  <url><loc>https://readro.example/pages/search.html</loc></url>
+  <url><loc>https://readro.example/pages/about.html</loc></url>
+  <url><loc>https://readro.example/pages/contact.html</loc></url>
+  <url><loc>https://readro.example/pages/privacy.html</loc></url>
+  <url><loc>https://readro.example/pages/terms.html</loc></url>
+  <url><loc>https://readro.example/pages/copyright.html</loc></url>
+</urlset>
